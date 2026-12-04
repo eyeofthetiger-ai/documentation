@@ -11,6 +11,7 @@ port forwarding is required.
 | [Connect to the Portal](connect-to-portal.md) | Link your camera, get an API key, test with curl and MCP |
 | [Minimal examples](minimal_examples/) | Smoke-test every endpoint (bash + MCP): snapshot, clip, **audio clip**, **live-stream**, status, library, usage |
 | [Marketplace](marketplace.md) | Install apps from the portal's Marketplace, pay with credits, and publish your own app step by step, starting from the [Hello, world template](https://github.com/eyeofthetiger-ai/hello-world-app) |
+| [Recordings kept on your EOT-1](recordings-on-request.md) | Keep continuous recording on the EOT-1, fetch whole segments or clips cut on the EOT-1, or have them delivered straight to your own storage |
 | [Apps](../local/apps/README.md) | What apps are, and how running on your EOT-1 compares with running in the cloud (`cpu-tiny`, `cpu-small` or `gpu-l4`) |
 
 ## Live streaming and audio
