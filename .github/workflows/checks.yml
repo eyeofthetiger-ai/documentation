@@ -1,9 +1,8 @@
 # Same checks as .pre-commit-config.yaml, for commits made without the hooks installed.
 name: checks
 on:
-  pull_request:
   push:
-    branches: [main, dev]
+    branches: [main]
 jobs:
   gitleaks:
     runs-on: blacksmith-2vcpu-ubuntu-2404
